@@ -1,0 +1,28 @@
+{
+  "name": "posthawk-nextjs-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Send transactional email from a Next.js App Router project using the Posthawk SDK + React Email. Deploys to Vercel with one click.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "preview-email": "email dev --dir emails"
+  },
+  "dependencies": {
+    "next": "^16.1.1",
+    "posthawk": "^0.5.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "@react-email/components": "^0.0.32",
+    "@react-email/render": "^1.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "react-email": "^3.0.0",
+    "typescript": "^5.9.3"
+  }
+}
